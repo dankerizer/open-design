@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "clone-audit-mt3d7roz",
+  "title": "Clone Audit",
+  "version": "0.1.0",
+  "description": "- Project: /Users/hadie/Library/Application Support/Open Design/namespaces/release-stable/data/projects/1db14e63-a7b1-4588-9992-1f8ba8b059cc - Scanned files: 24 - Findings: 389",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

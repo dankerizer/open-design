@@ -1,0 +1,375 @@
+# Clone Audit
+
+- Project: /Users/hadie/Library/Application Support/Open Design/namespaces/release-stable/data/projects/1db14e63-a7b1-4588-9992-1f8ba8b059cc
+- Scanned files: 24
+- Findings: 389
+
+## 保真度硬伤（字体 / 图片 / 颜色）
+- 未发现
+
+## 追踪脚本 / 统计像素
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:155 · Google Tag Manager · `googletagmanager`
+
+## 原站品牌残留
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:2 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:3 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:4 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:5 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:6 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:7 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `Openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · brand residue: Openship · `openship`
+- .file-versions/0eb547304658805aad788d32/manifest.json:13 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `Openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · brand residue: Openship · `openship`
+- .file-versions/c747132523a5e767271a7357/manifest.json:13 · brand residue: Openship · `openship`
+- assets/css/openship.io/106d94589e5ca10f-7ea50af7ac.css:1 · brand residue: Openship · `Openship`
+- index.html:2 · brand residue: Openship · `openship`
+- index.html:3 · brand residue: Openship · `openship`
+- index.html:4 · brand residue: Openship · `openship`
+- index.html:5 · brand residue: Openship · `openship`
+- index.html:6 · brand residue: Openship · `openship`
+- index.html:7 · brand residue: Openship · `openship`
+- index.html:9 · brand residue: Openship · `openship`
+- index.html:9 · brand residue: Openship · `Openship`
+- index.html:9 · brand residue: Openship · `Openship`
+- index.html:9 · brand residue: Openship · `openship`
+- index.html:9 · brand residue: Openship · `Openship`
+- index.html:9 · brand residue: Openship · `Openship`
+- index.html:9 · brand residue: Openship · `openship`
+- index.html:9 · brand residue: Openship · `Openship`
+- index.html:9 · brand residue: Openship · `openship`
+- 还有 41 条未展开
+
+## 日文残留
+- 未发现
+
+## TODO / 占位内容
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:265 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:280 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/references/deliverables.md:137 · TODO / placeholder content · `TODO`
+- .od-skills/web-clone-a5a9cd5828/references/design-dna.md:41 · TODO / placeholder content · `TODO`
+- assets/css/openship.io/682cda29355228ad-7adb1e8f66.css:1 · TODO / placeholder content · `todo`
+
+## 外部依赖 / 外链风险
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://openship.io`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://openship.io`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://openship.io/resources/rss.xml`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://openship.io`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://openship.io/opengraph-image-12o0cb?1fbb7881b564704a`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://openship.io/twitter-image-12o0cb?567aaf4efccbf270`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://github.com/oblien/openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://github.com/oblien/openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://github.com/oblien/openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://github.com/oblien/openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://github.com/oblien/openship/blob/main/LICENSE`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://oblien.com`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://github.com/oblien/openship`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://x.com/openshipio`
+- .file-versions/0eb547304658805aad788d32/0001-f6187dbc-389c-4516-b9c7-8c05582e6957.html:9 · external URL · `https://discord.gg/Q9eWNCeXjg`
+- .file-versions/0eb547304658805aad788d32/manifest.json:13 · external URL · `https://openship.io/`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.oblien.com`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.oblien.com`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/resources/rss.xml`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/opengraph-image-12o0cb?1fbb7881b564704a`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/twitter-image-12o0cb?567aaf4efccbf270`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/android-chrome-512x512.png`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://x.com/openshipio`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://discord.gg/Q9eWNCeXjg`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/docs?q={search_term_string}`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/download`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://www.apache.org/licenses/LICENSE-2.0`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org/InStock`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/nextdotjs/000000`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/nodedotjs/5FA04E`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/python/3776AB`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/go/00ADD8`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/rust/000000`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/docker/2496ED`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/postgresql/4169E1`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/redis/FF4438`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/rubyonrails/D30001`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/laravel/FF2D20`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/django/092E20`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/bun/000000`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/nextdotjs/000000`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/nodedotjs/5FA04E`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/python/3776AB`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/go/00ADD8`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/rust/000000`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/docker/2496ED`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/postgresql/4169E1`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/redis/FF4438`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/rubyonrails/D30001`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/laravel/FF2D20`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/django/092E20`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.simpleicons.org/bun/000000`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship/blob/main/LICENSE`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://oblien.com`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://x.com/openshipio`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://discord.gg/Q9eWNCeXjg`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship/blob/main/LICENSE\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://oblien.com\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://x.com/openshipio\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://discord.gg/Q9eWNCeXjg\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.oblien.com\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://cdn.oblien.com\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/android-chrome-512x512.png\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://x.com/openshipio\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://discord.gg/Q9eWNCeXjg\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/docs?q={search_term_string}\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/download\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://www.apache.org/licenses/LICENSE-2.0\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://schema.org/InStock\\\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship/blob/main/LICENSE\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://oblien.com\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://x.com/openshipio\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://discord.gg/Q9eWNCeXjg\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship/blob/main/LICENSE\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://oblien.com\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://github.com/oblien/openship\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://x.com/openshipio\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://discord.gg/Q9eWNCeXjg\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/resources/rss.xml\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/opengraph-image-12o0cb?1fbb7881b564704a\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://openship.io/twitter-image-12o0cb?567aaf4efccbf270\`
+- .file-versions/c747132523a5e767271a7357/0001-7d3821f7-e08d-4efb-8ced-a1661cd7a53e.html:1 · external URL · `https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496`
+- .file-versions/c747132523a5e767271a7357/manifest.json:13 · external URL · `https://openship.io/`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:64 · external URL · `https://raw.githubusercontent.com/`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:171 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:176 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/SKILL.md:183 · external URL · `http://127.0.0.1:`
+- .od-skills/web-clone-a5a9cd5828/references/design-dna.md:7 · external URL · `https://github.com/zanwei/design-dna`
+- .od-skills/web-clone-a5a9cd5828/references/effect-extraction.md:6 · external URL · `https://github.com/lixiaolin94/skills`
+- .od-skills/web-clone-a5a9cd5828/references/marbles-case.md:3 · external URL · `https://chiuhans111.github.io/marbles/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:38 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:49 · external URL · `https://use.typekit.net/`
+- .od-skills/web-clone-a5a9cd5828/references/static-mirror.md:51 · external URL · `https://use\.typekit\.net/`
+- index.html:9 · external URL · `https://openship.io`
+- index.html:9 · external URL · `https://openship.io`
+- index.html:9 · external URL · `https://openship.io/resources/rss.xml`
+- index.html:9 · external URL · `https://openship.io`
+- index.html:9 · external URL · `https://openship.io/opengraph-image-12o0cb?1fbb7881b564704a`
+- index.html:9 · external URL · `https://openship.io/twitter-image-12o0cb?567aaf4efccbf270`
+- index.html:9 · external URL · `https://github.com/oblien/openship`
+- index.html:9 · external URL · `https://github.com/oblien/openship`
+- index.html:9 · external URL · `https://github.com/oblien/openship`
+- index.html:9 · external URL · `https://github.com/oblien/openship`
+- index.html:9 · external URL · `https://github.com/oblien/openship/blob/main/LICENSE`
+- index.html:9 · external URL · `https://oblien.com`
+- index.html:9 · external URL · `https://github.com/oblien/openship`
+- index.html:9 · external URL · `https://x.com/openshipio`
+- index.html:9 · external URL · `https://discord.gg/Q9eWNCeXjg`
+
+## 结论
+- 需要处理上面的残留项后再声明可部署。
+
+## Provenance
+
+Formalized by Open Design from candidate b1409f12-d36f-4c81-8527-16c6a45a2762.
